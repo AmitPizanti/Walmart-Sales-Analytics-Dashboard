@@ -4,4 +4,4 @@ Interactive Power BI dashboard analyzing Walmart’s sales performance across ca
 ## Repository Structure  
 ├── Walmart Sales Report.pbix # Power BI dashboard
 
-_Created and designed by **Amit Pizanti** | 2025_
+# _Created and designed by **Amit Pizanti** | 2025_
